@@ -1,0 +1,6 @@
+<script>start("/Users/anakhdeepkp/Desktop/Speech_Sample/core/assets/models/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("indictrans2","indictrans2",1,128,"128 B",1768517841,"1/16/26, 4:27:21 AM");</script>
+<script>addRow("indicwav2vec","indicwav2vec",1,96,"96 B",1768517169,"1/16/26, 4:16:09 AM");</script>
+<script>addRow(".DS_Store",".DS_Store",0,6148,"6.0 kB",1769431302,"1/26/26, 6:11:42 PM");</script>
+<script>addRow("libonnxruntime.1.23.2.dylib","libonnxruntime.1.23.2.dylib",0,27623992,"26.3 MB",1768288517,"1/13/26, 12:45:17 PM");</script>

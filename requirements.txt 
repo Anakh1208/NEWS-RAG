@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers
+pinecone-client==3.2.2
+transformers
+accelerate
+torch
+tqdm

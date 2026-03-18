@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+tqdm
+sentence-transformers
+pinecone-client
+fastapi
+uvicorn
+jinja2
